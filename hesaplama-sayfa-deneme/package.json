@@ -1,0 +1,14 @@
+{
+  "name": "hesaplama-araci",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.js",
+    "test": "node --test",
+    "start": "npm run build && npx serve dist"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}

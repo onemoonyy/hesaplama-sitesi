@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOEFL ve YDS eşdeğerliği | Hesaplama Aracı</title>
+<meta name="description" content="TOEFL iBT puanının YDS karşılığını veya bir YDS puanı için gereken TOEFL iBT puanını bulur.">
+<script>document.documentElement.classList.add("js");try{var t=localStorage.getItem("tema");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-slug="toefl-yds-esdegerligi">
+<header class="ust"><div class="kap ust-ic">
+<a class="marka" href="index.html">Hesaplama Aracı</a>
+<button type="button" id="menu-ac" class="tema menu-dugme" aria-expanded="false" aria-controls="ana-menu">Menü</button>
+<button type="button" id="tema" class="tema">Gece modu</button>
+<nav id="ana-menu" class="ana-menu" aria-label="Hesaplama kategorileri"><details class="kat"><summary>Sağlık</summary><ul><li><a href="vucut-kitle-indeksi.html">Vücut kitle indeksi</a></li><li><a href="bazal-metabolizma.html">Bazal metabolizma hızı</a></li><li><a href="gunluk-su-ihtiyaci.html">Günlük su ihtiyacı</a></li><li><a href="ideal-kilo.html">İdeal kilo</a></li></ul></details><details class="kat"><summary>Finans</summary><ul><li><a href="kredi-taksiti.html">Kredi taksiti</a></li><li><a href="bilesik-faiz.html">Bileşik faiz</a></li><li><a href="kdv.html">KDV hesaplama</a></li><li><a href="yuzde-degisimi.html">Yüzde değişimi</a></li><li><a href="indirim.html">İndirim hesaplama</a></li><li><a href="hesap-bolusme.html">Hesap bölüşme ve bahşiş</a></li><li><a href="saatlik-ucret.html">Saatlik ücret hesaplama</a></li><li><a href="kur-hesaplama.html">Kur hesaplama</a></li></ul></details><details class="kat"><summary>Matematik</summary><ul><li><a href="yuzde-hesaplama.html">Yüzde hesaplama</a></li><li><a href="ortalama.html">Ortalama hesaplama</a></li><li><a href="faktoriyel.html">Faktöriyel</a></li><li><a href="ebob-ekok.html">EBOB ve EKOK</a></li><li><a href="asal-sayi.html">Asal sayı kontrolü</a></li></ul></details><details class="kat"><summary>Zaman</summary><ul><li><a href="saat-farki.html">Saat farkı hesaplama</a></li><li><a href="turkiye-saati.html">Türkiye saati hesaplama</a></li></ul></details><details class="kat"><summary>Eğitim</summary><ul><li><a href="not-ortalamasi.html">Notlarla ağırlıklı ortalama</a></li><li><a href="net-hesaplama.html">Net hesaplama</a></li><li><a href="finalden-kac-almaliyim.html">Finalden kaç almalıyım</a></li><li><a href="harf-notu-ortalamasi.html">Harf notu ortalaması (4&#39;lük sistem)</a></li><li><a href="yds-puan-hesaplama.html">YDS puan hesaplama</a></li><li><a href="toefl-yds-esdegerligi.html" aria-current="page">TOEFL ve YDS eşdeğerliği</a></li></ul></details><details class="kat"><summary>Dönüştürücü</summary><ul><li><a href="uzunluk-donusturme.html">Uzunluk dönüştürme</a></li><li><a href="sicaklik-donusturme.html">Sıcaklık dönüştürme</a></li><li><a href="agirlik-donusturme.html">Ağırlık dönüştürme</a></li></ul></details></nav>
+</div></header>
+<main class="kap"><p><a href="index.html">Tüm hesaplamalar</a></p>
+<h1>TOEFL ve YDS eşdeğerliği</h1><p class="alt">TOEFL iBT puanının YDS karşılığını veya bir YDS puanı için gereken TOEFL iBT puanını bulur.</p><p class="alt">Sonuçlar ÖSYM eşdeğerlik tablosuna göre (TOEFL iBT 0-120 ölçeği) verilir. Tabloda ara puanlar için resmî bir kural yoktur, bu yüzden araç bir alttaki satırı esas alır. IELTS bu tabloda yer almaz. Başvuru için ÖSYM&#39;nin güncel tablosunu kontrol edin.</p>
+<div class="duzen">
+<form id="form" class="panel" novalidate><div class="alan"><label for="yon">Dönüşüm yönü</label><select id="yon" name="yon"><option value="toefl-yds">TOEFL iBT → YDS</option><option value="yds-toefl">YDS → TOEFL iBT</option></select></div><div class="alan"><label for="puan">Puan (TOEFL iBT 0-120 veya YDS 0-100)</label><input id="puan" name="puan" type="number" required autocomplete="off" step="any" inputmode="decimal"></div><button type="submit">Hesapla</button></form>
+<div id="sonuc" class="panel" aria-live="polite"><p class="alt">Değerleri girip Hesapla'ya basın.</p></div>
+</div></main>
+<script src="app.js" defer></script>
+</body>
+</html>
